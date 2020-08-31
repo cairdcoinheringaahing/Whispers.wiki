@@ -1,0 +1,1 @@
+Following is a list of commands available in the most recent version of Whispers. Commands that are also available in previous versions are marked with a superscript number, referencing which version(s) they are available in.
