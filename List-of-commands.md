@@ -28,6 +28,7 @@ Following is a list of commands available in the most recent version of Whispers
 | `𝔹`       | `{0, 1}`          | The set of Boolean numbers      | 2, 3     |
 | `ℂ`       | `ℂ`               | The set of complex numbers      | 2, 3     |
 | `𝔼`       | `𝔼`               | The set of even numbers         | 3        |
+| `ℍ`       | `ℍ`               | The set of quaternions          | 3        |
 | `𝕁`       | `𝕁`                | The set of non-integers         | 3        |
 | `𝕄`      | `𝕄`               | The set of all matrices         | 3        |
 | `ℕ`       | `ℕ`               | The set of natural numbers      | 2, 3     |
