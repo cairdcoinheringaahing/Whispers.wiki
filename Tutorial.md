@@ -4,4 +4,26 @@ This tutorial is written for the latest version of Whispers: version 3. However,
 
 ## How Whispers executes a program
 
-A program in Whispers consists of a series of lines, each of which consisting of exactly 1 instruction (bar a few exceptions). The interpreter will only ever run the last valid line in the program. Every other line is only run when it is referenced by a line that has already been run.
+A program in Whispers consists of a series of lines, each of which consisting of exactly 1 instruction (bar a few exceptions). The interpreter will only ever run the last valid line in the program. Every other line is only run when it is referenced by a line that has already been run. For example, if we take the Hello, World! example:
+
+    > "Hello, World!"
+    >> Output 1
+
+[Try it online!](https://tio.run/##K8/ILC5ILSo2@v/fTkHJIzUnJ19HITy/KCdFUYnLzk7Bv7SkoLREwfD/fwA "Whispers v2 – Try It Online")
+
+The only line that is run is the final line i.e. `>> Output 1`. However, this calls line **1** and outputs the return value, which is just the string `"Hello, World!"`. It is this mechanism - other lines calling each other - that programs in Whispers can do anything.
+
+Whispers is both strict and lenient when it comes to syntax. Lines used in a program must fit one of a number of patterns in order to be valid syntax. However, all lines that don't match any of these patterns are simply ignored from the program. Therefore, that means that the following program is, as far as Whispers is concerned, exactly the same as the Hello, World! program:
+
+    Lines must start with >
+    > "Hello, World!"
+    > But that isn't the only requirement
+    >> Output 1
+
+[Try it online!](https://tio.run/##FcoxDoMwEETRnlNMaGjShAO4SJUCiTI1Eit5JWPD7lgop3eg@3r6Z1TfxXxsbdIsjq064VyMOJURoQvoP5JSeeJbLK2P/pJ3JRgXQj0PdwpKTj@YHFVNNsnsQsBcuV/nq7U/ "Whispers v2 – Try It Online")
+
+As a result, Whispers is very good for [polyglots](https://en.wikipedia.org/wiki/Polyglot_(computing)) as it simply ignores most lines in such programs.
+
+## Patterns of lines
+
+As of version 3 there are 8 possible patterns a line can match. Version 2 has 6, 1 of which has been depreciated, and version 1 has 5 of the 6 available in version 2. These 9 patterns are: 
