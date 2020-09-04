@@ -63,6 +63,22 @@ Following is a list of commands available in the most recent version of Whispers
 | `ε₀`      | 8.8541878128e-12  | [Vacuum permittivity][32]       | 3        |
 | `θₘ`      | 0.9553166181245094| [Magic angle][33]               | 3        |
 
+## Sequences
+
+## Infix commands
+
+## Prefix commands
+
+## Postfix commands
+
+## Functions
+
+## Loops
+
+## I/O
+
+## Characteristic
+
   [1]:  https://en.wikipedia.org/wiki/Empty_set
   [2]:  https://en.wikipedia.org/wiki/Catalan%27s_constant
   [3]:  https://en.wikipedia.org/wiki/Gauss%27s_constant
