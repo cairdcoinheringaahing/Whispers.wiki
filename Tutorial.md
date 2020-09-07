@@ -26,4 +26,21 @@ As a result, Whispers is very good for [polyglots](https://en.wikipedia.org/wiki
 
 ## Patterns of lines
 
-As of version 3 there are 8 possible patterns a line can match. Version 2 has 6, 1 of which has been depreciated, and version 1 has 5 of the 6 available in version 2. These 9 patterns are: 
+As of version 3 there are 8 possible patterns a line can match. Version 2 has 6, 1 of which has been depreciated, and version 1 has 5 of the 6 available in version 2. These 9 patterns are:
+
+### Functions
+
+    >> sin(2)
+
+Function lines begin with `>> `, followed by the name of a [mathematical function](https://github.com/cairdcoinheringaahing/Whispers/wiki/List-of-commands#functions), open brackets, the argument to that function and then a closing bracket. The argument is either a line reference (an integer, `LAST`, `FIRST`, `NEXT` or `PREVIOUS`) or `L` or `R` (the left or right arguments). Alternatively, some functions take multiple arguments, in one of two ways:
+
+- By using subscript or superscript characters. For example, `Li₄(x)` implements the [polylogarithm](https://en.wikipedia.org/wiki/Polylogarithm) of order 4
+- By using the [hypergeometric function](https://en.wikipedia.org/wiki/Hypergeometric_function) `₂F₁(a,b;c;z)`
+
+Functions aren't available in version 1. In version 2, only a limited set of functions are available (noted in the list of functions page), none of which take multiple arguments.
+
+### Operators
+
+    >> 1+2
+
+Operators are the standard lines in Whispers. They are either infix, such as the example above, prefix, postfix or surround and consist of a single command and its arguments.
