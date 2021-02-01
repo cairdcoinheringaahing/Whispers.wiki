@@ -44,3 +44,34 @@ Functions aren't available in version 1. In version 2, only a limited set of fun
     >> 1+2
 
 Operators are the standard lines in Whispers. They are either infix, such as the example above, prefix, postfix or surround and consist of a single command and its arguments.
+
+- Infix operators are always in the format
+
+    >> <arg><cmd><arg>
+
+  For example,
+
+      >> 1≠2
+
+   These are very simple. They get the values referenced by the two arguments and run the command on these two values.
+
+- Prefix and postfix operators have the formats
+
+      >> <cmd><arg>
+      >> <arg><cmd>
+
+  respectively. Again, very simple, both command formats get the value referenced by the argument, then run the command on this value.
+
+- Surround operators are usually some form of bracket and take the format
+
+      >> <open><arg><close>
+
+  For example, to get the [ceiling](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions) of the argument, you would use
+
+      >> ⌈1⌉
+
+Functionally, there is no difference between posfix, prefix and surround operators, simply their format.
+
+## Streams
+
+Streams are the only method of output
