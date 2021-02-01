@@ -257,7 +257,7 @@ These commands are only available in version 3.
 
 | Symbol | Description (L is arg) | Version |
 |:------:|:----------------------:|:-------:|
-| `||`   | Absolute value         | 1, 2, 3 |
+| `\|\|` | Absolute value         | 1, 2, 3 |
 | `⌈⌉`   | Ceiling                | 1, 2, 3 |
 | `⌊⌋`   | Floor                  | 1, 2, 3 |
 | `⌈⌋`   | Convert to integer     | 1, 2, 3 |
