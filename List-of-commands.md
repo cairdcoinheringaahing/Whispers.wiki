@@ -143,8 +143,8 @@ These commands are only available in version 3.
 | `⊓`    | GCD                                         | 1, 2, 3 |
 | `⊔`    | LCM                                         | 1, 2, 3 |
 | `∘`    | Compose line L with argument R              | 1, 2, 3 |
-| `⊤`    | Convert L to base R                         | 1, 2, 3 |
-| `⊥`    | Convert L from base R                       | 1, 2, 3 |
+| `⊥`    | Convert L to base R                         | 1, 2, 3 |
+| `⊤`    | Convert L from base R                       | 1, 2, 3 |
 | `…`    | `[L, L+1, ..., R-1, R]`                     | 1, 2, 3 |
 | `⍟`    | Log base R of L                            | 1, 2, 3 |
 | `ⁱ`    | Index of R in L                             | 1, 2, 3 |
