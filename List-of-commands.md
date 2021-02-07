@@ -151,7 +151,8 @@ These commands are only available in version 3.
 | `ⁿ`    | Rth index into L (modular)                  | 1, 2, 3 |
 | `‖`    | L concatenated with R                       | 1, 2, 3 |
 | `ᶠ`    | First R elements of L                       | 1, 2, 3 |
-| `ᵗ`    | Last R elements of L                        | 1, 2, 3 |
+| `ᵗ`    | Drop the first R elements of L              | 1, 2, 3 |
+| `ˡ`    | Last R elements of L                        | 1, 2, 3 |
 | `∓`    | `[L-R, L+R]`                                | 2, 3    |
 | `∕`    | Integer division                            | 2, 3    |
 | `∠`    | [2 argument arctangent][50]                 | 2, 3    |
@@ -273,184 +274,184 @@ These commands are only available in version 3.
 
 Functions aren't available in version 1
 
-|     Function     |     Description     | Version |
-|:----------------:|:-------------------:|:-------:|
-| `sin`            | Sine                |
-| `cos`            | Cosine              |
-| `tan`            | Tangent             |
-| `sec`            | Secant              |
-| `csc`            | Cosecant            |
-| `cot`            | Cotangent           |
-| `arcsin`         | Inverse sine        |
-| `arccos`         | Inverse cosine      |
-| `arctan`         | Inverse tangent     |
-| `arcsec`         | Inverse secant      |
-| `arccsc`         | Inverse cosecant    |
-| `arccot`         | Inverse cotangent   |
-| `cosh`           | Hyperbolic cos      |
-| `sinh`           | Hyperbolic sin      |
-| `tanh`           | Hyperbolic tan      |
-| `sech`           | Hyperbolic sec      |
-| `csch`           | Hyperbolic cosec    |
-| `coth`           | Hyperbolic cot      |
-| `arcosh`         | Inverse hyperbolic cos|
-| `arsinh`         | Inverse hyperbolic sin|
-| `artanh`         | Inverse hyperbolic tan|
-| `arsech`         | Inverse hyperbolic sec|
-| `arcsch`         | Inverse hyperbolic cosec|
-| `arcoth`         | Inverse hyperbolic cot|
-| `∂sin`           | `cos`               |
-| `∂cos`           | `-sin`              |
-| `∂tan`           | `sec²`              |
-| `∂sec`           | `tan÷cos`           |
-| `∂csc`           | `-cosec⋅cot`        |
-| `∂cot`           | `-cosec²`           |
-| `∂arcsin`        | [Arcsin derivative][60]|
-| `∂arccos`        | [Arccos derivative][60]|
-| `∂arctan`        | [Arctan derivative][60]|
-| `∂arcsec`        | [Arcsec derivative][60]|
-| `∂arccsc`        | [Arccsc derivative][60]|
-| `∂arccot`        | [Arccot derivative][60]|
-| `∂cosh`          | `sinh`              |
-| `∂sinh`          | `cosh`              |
-| `∂tanh`          | `sech²`             |
-| `∂sech`          | `-tanh÷cosh`        |
-| `∂csch`          | `-csch⋅coth`        |
-| `∂coth`          | `-csch²`            |
-| `∂arcosh`        | [Arcosh derivative][61]|
-| `∂arsinh`        | [Arsinh derivative][61]|
-| `∂artanh`        | [Artanh derivative][61]|
-| `∂arsech`        | [Arsech derivative][61]|
-| `∂arcsch`        | [Arcsch derivative][61]|
-| `∂arcoth`        | [Arcoth derivative][61]|
-| `∫sin`           | `-cos`              |
-| `∫cos`           | `sin`               |
-| `∫tan`           | `ln(sec(x))`        |
-| `∫sec`           | `ln(sec(x)+tan(x))` |
-| `∫csc`           | `-ln(csc(x)+cot(x))`|
-| `∫cot`           | `ln(sin(x))`        |
-| `∫arcsin`        | [Arcsin integral][62]|
-| `∫arccos`        | [Arccos integral][62]|
-| `∫arctan`        | [Arctan integral][62]|
-| `∫arcsec`        | [Arcsec integral][62]|
-| `∫arccsc`        | [Arccsc integral][62]|
-| `∫arccot`        | [Arccot integral][62]|
-| `∫cosh`          | `sinh`              |
-| `∫sinh`          | `cosh`              |
-| `∫tanh`          | `ln(cosh(x))`       |
-| `∫sech`          | `arctan(sinh(x))`   |
-| `∫csch`          | `ln(tanh(x÷2))`     |
-| `∫coth`          | `ln(sinh(x))`       |
-| `∫arcosh`        | [Arcosh integral][63]|
-| `∫arsinh`        | [Arsinh integral][63]|
-| `∫artanh`        | [Artanh integral][63]|
-| `∫arsech`        | [Arsech integral][63]|
-| `∫arcsch`        | [Arcsch integral][63]|
-| `∫arcoth`        | [Arcoth integral][63]|
-| `exsec`          | 
-| `excosec`        | 
-| `versin`         | 
-| `coversin`       | 
-| `haversin`       | 
-| `hacoversin`     | 
-| `vercos`         | 
-| `covercos`       | 
-| `havercos`       | 
-| `hacovercos`     | 
-| `cis`            | 
-| `sinc`           | 
-| `arcexsec`       | 
-| `arcexcosec`     | 
-| `arcversin`      | 
-| `arccoversin`    | 
-| `archaversin`    | 
-| `archacoversin`  | 
-| `arcvercos`      | 
-| `arccovercos`    | 
-| `archavercos`    | 
-| `archacovercos`  | 
-| `∫exsec`         | 
-| `∫excosec`       | 
-| `∫versin`        | 
-| `∫coversin`      | 
-| `∫haversin`      | 
-| `∫hacoversin`    | 
-| `∫vercos`        | 
-| `∫covercos`      | 
-| `∫havercos`      | 
-| `∫hacovercos`    | 
-| `∫arcexsec`      | 
-| `∫arcexcosec`    | 
-| `∫arcversin`     | 
-| `∫arccoversin`   | 
-| `∫archaversin`   | 
-| `∫archacoversin` | 
-| `∫arcvercos`     | 
-| `∫arccovercos`   | 
-| `∫archavercos`   | 
-| `∫archacovercos` | 
-| `Si`             | 
-| `si`             | 
-| `Ci`             | 
-| `Cin`            | 
-| `Shi`            | 
-| `Chi`            | 
-| `∂Ci`            | 
-| `∂Cin`           | 
-| `∂Shi`           | 
-| `∂Chi`           | 
-| `∫Si`            | 
-| `∫si`            | 
-| `∫Ci`            | 
-| `∫Cin`           | 
-| `∫Shi`           | 
-| `∫Chi`           | 
-| `exp`            | 
-| `Ei`             | 
-| `E₁`             | 
-| `erf`            | 
-| `erfc`           | 
-| `erfi`           | 
-| `erfcx`          | 
-| `D₊`             | 
-| `D₋`             | 
-| `log`            | 
-| `lg`             | 
-| `ln`             | 
-| `li`             | 
-| `Li`             | 
-| `Li₂`            | 
-| `log*`           | 
-| `lg*`            | 
-| `ln*`            | 
-| `Lc`             | 
-| `Ai`             | 
-| `Bi`             | 
-| `arg`            | 
-| `sgn`            | 
-| `HCN`            | 
-| `LCN`            | 
-| `agm`            | 
-| `mat`            | 
-| `adj`            | 
-| `inv`            | 
-| `∂erf`           | 
-| `∂erfc`          | 
-| `∂erfi`          | 
-| `∂erfcx`         | 
-| `∂D₊`            | 
-| `∂D₋`            | 
-| `∂log`           | 
-| `∂lg`            | 
-| `∂ln`            | 
-| `∂li`            | 
+|     Function     |       Description       | Version |
+|:----------------:|:-----------------------:|:-------:|
+| `sin`            | Sine                    | 2, 3    |
+| `cos`            | Cosine                  | 2, 3    |
+| `tan`            | Tangent                 | 2, 3    |
+| `sec`            | Secant                  | 2, 3    |
+| `csc`            | Cosecant                | 2, 3    |
+| `cot`            | Cotangent               | 2, 3    |
+| `arcsin`         | Inverse sine            | 2, 3    |
+| `arccos`         | Inverse cosine          | 2, 3    |
+| `arctan`         | Inverse tangent         | 2, 3    |
+| `arcsec`         | Inverse secant          | 2, 3    |
+| `arccsc`         | Inverse cosecant        | 2, 3    |
+| `arccot`         | Inverse cotangent       | 2, 3    |
+| `cosh`           | Hyperbolic cos          | 2, 3    |
+| `sinh`           | Hyperbolic sin          | 2, 3    |
+| `tanh`           | Hyperbolic tan          | 2, 3    |
+| `sech`           | Hyperbolic sec          | 2, 3    |
+| `csch`           | Hyperbolic cosec        | 2, 3    |
+| `coth`           | Hyperbolic cot          | 2, 3    |
+| `arcosh`         | Inverse hyperbolic cos  | 2, 3    |
+| `arsinh`         | Inverse hyperbolic sin  | 2, 3    |
+| `artanh`         | Inverse hyperbolic tan  | 2, 3    |
+| `arsech`         | Inverse hyperbolic sec  | 2, 3    |
+| `arcsch`         | Inverse hyperbolic cosec| 2, 3    |
+| `arcoth`         | Inverse hyperbolic cot  | 2, 3    |
+| `∂sin`           | `cos`                   | 2, 3    |
+| `∂cos`           | `-sin`                  | 2, 3    |
+| `∂tan`           | `sec²`                  | 2, 3    |
+| `∂sec`           | `tan÷cos`               | 2, 3    |
+| `∂csc`           | `-cosec⋅cot`            | 2, 3    |
+| `∂cot`           | `-cosec²`               | 2, 3    |
+| `∂arcsin`        | [Arcsin derivative][60] | 3       |
+| `∂arccos`        | [Arccos derivative][60] | 3       |
+| `∂arctan`        | [Arctan derivative][60] | 3       |
+| `∂arcsec`        | [Arcsec derivative][60] | 3       |
+| `∂arccsc`        | [Arccsc derivative][60] | 3       |
+| `∂arccot`        | [Arccot derivative][60] | 3       |
+| `∂cosh`          | `sinh`                  | 2, 3    |
+| `∂sinh`          | `cosh`                  | 2, 3    |
+| `∂tanh`          | `sech²`                 | 2, 3    |
+| `∂sech`          | `-tanh÷cosh`            | 2, 3    |
+| `∂csch`          | `-csch⋅coth`            | 2, 3    |
+| `∂coth`          | `-csch²`                | 2, 3    |
+| `∂arcosh`        | [Arcosh derivative][61] | 3       |
+| `∂arsinh`        | [Arsinh derivative][61] | 3       |
+| `∂artanh`        | [Artanh derivative][61] | 3       |
+| `∂arsech`        | [Arsech derivative][61] | 3       |
+| `∂arcsch`        | [Arcsch derivative][61] | 3       |
+| `∂arcoth`        | [Arcoth derivative][61] | 3       |
+| `∫sin`           | `-cos`                  | 3       |
+| `∫cos`           | `sin`                   | 3       |
+| `∫tan`           | `ln(sec(x))`            | 3       |
+| `∫sec`           | `ln(sec(x)+tan(x))`     | 3       |
+| `∫csc`           | `-ln(csc(x)+cot(x))`    | 3       |
+| `∫cot`           | `ln(sin(x))`            | 3       |
+| `∫arcsin`        | [Arcsin integral][62]   | 3       |
+| `∫arccos`        | [Arccos integral][62]   | 3       |
+| `∫arctan`        | [Arctan integral][62]   | 3       |
+| `∫arcsec`        | [Arcsec integral][62]   | 3       |
+| `∫arccsc`        | [Arccsc integral][62]   | 3       |
+| `∫arccot`        | [Arccot integral][62]   | 3       |
+| `∫cosh`          | `sinh`                  | 3       |
+| `∫sinh`          | `cosh`                  | 3       |
+| `∫tanh`          | `ln(cosh(x))`           | 3       |
+| `∫sech`          | `arctan(sinh(x))`       | 3       |
+| `∫csch`          | `ln(tanh(x÷2))`         | 3       |
+| `∫coth`          | `ln(sinh(x))`           | 3       |
+| `∫arcosh`        | [Arcosh integral][63]   | 3       |
+| `∫arsinh`        | [Arsinh integral][63]   | 3       |
+| `∫artanh`        | [Artanh integral][63]   | 3       |
+| `∫arsech`        | [Arsech integral][63]   | 3       |
+| `∫arcsch`        | [Arcsch integral][63]   | 3       |
+| `∫arcoth`        | [Arcoth integral][63]   | 3       |
+| `exsec`          | [Exsecant][64]          | 3       |
+| `excosec`        | [Excosecant][64]        | 3       |
+| `versin`         | [Versine][65]           | 3       |
+| `coversin`       | [Coversine][65]         | 3       |
+| `haversin`       | [Haversine][65]         | 3       |
+| `hacoversin`     | [Hacoversine][65]       | 3       |
+| `vercos`         | [Vercosine][65]         | 3       |
+| `covercos`       | [Covercosine][65]       | 3       |
+| `havercos`       | [Havercosine][65]       | 3       |
+| `hacovercos`     | [Hacovercosine][65]     | 3       |
+| `cis`            | [`cis(x)`][66]          | 2, 3    |
+| `sinc`           | [`sinc(x)`][67]         | 3       |
+| `arcexsec`       | [Arcexsec][68]          | 3       |
+| `arcexcosec`     | [Arcexcosec][68]        | 3       |
+| `arcversin`      | [Arcversin][69]         | 3       |
+| `arccoversin`    | [Arccoversin][69]       | 3       |
+| `archaversin`    | [Archaversin][69]       | 3       |
+| `archacoversin`  | [Archacoversin][69]     | 3       |
+| `arcvercos`      | [Arcvercos][69]         | 3       |
+| `arccovercos`    | [Arccovercos][69]       | 3       |
+| `archavercos`    | [Archavercos][69]       | 3       |
+| `archacovercos`  | [Archacovercos][69]     | 3       |
+| `∫exsec`         | `ln(sec(x)+tan(x))-x`   | 3       |
+| `∫excosec`       | `-ln(csc(x)+coth(x))-x` | 3       |
+| `∫versin`        | `x-sin(x)`              | 3       |
+| `∫coversin`      | `x+cos(x)`              | 3       |
+| `∫haversin`      | `(x-sin(x))÷2`          | 3       |
+| `∫hacoversin`    | `(x+cos(x))÷2`          | 3       |
+| `∫vercos`        | `x+sin(x)`              | 3       |
+| `∫covercos`      | `x-cos(x)`              | 3       |
+| `∫havercos`      | `(x+sin(x))÷2`          | 3       |
+| `∫hacovercos`    | `(x-cos(x))÷2`          | 3       |
+| `∫arcexsec`      | `(x+1)⋅arcsec(x+1)-arcosh(x+1)`| 3       |
+| `∫arcexcosec`    | `(x+1)⋅arccsc(x+1)+arcosh(x+1)`| 3       |
+| `∫arcversin`     | `√(2x-x²)+(x-1)⋅arccos(1-x)`| 3       |
+| `∫arccoversin`   | `(x-1)⋅arcsin(1-x)-√(2x-x²)`| 3       |
+| `∫archaversin`   | `(√(4x-x²)-(1-2x)⋅arccos(1-2x))÷2`| 3       |
+| `∫archacoversin` | `((2x-1)⋅arcsin(1-2x)-√(4x-x²))÷2`| 3       |
+| `∫arcvercos`     | `(x-1)⋅arccos(x-1)-√(1-(x-1)²)`| 3       |
+| `∫arccovercos`   | `(x-1)⋅arcsin(x-1)+√(1-(x-1)²)`| 3       |
+| `∫archavercos`   | `((2x-1)⋅arccos(2x-1)-√(1-(2x-1)²))÷2`| 3       |
+| `∫archacovercos` | `((2x-1)⋅arcsin(2x-1)+√(1-(2x-1)²))÷2`| 3       |
+| `Si`             | [Sine integral][70]     | 3       |
+| `si`             | [Sine integral][70]     | 3       |
+| `Ci`             | [Cosine integral][70]   | 3       |
+| `Cin`            | [Cosine integral][70]   | 3       |
+| `Shi`            | [Hyperbolic sine integral][70]| 3       |
+| `Chi`            | [Hyperbolic cosine integral][70]| 3       |
+| `∂Ci`            | `cos(x)÷x`              | 3       |
+| `∂Cin`           | `(1-cos(x))÷x`          | 3       |
+| `∂Shi`           | `sinh(x)÷x`             | 3       |
+| `∂Chi`           | `cosh(x)÷x`             | 3       |
+| `∫Si`            | `x⋅Si(x)+cos(x)`        | 3       | 
+| `∫si`            | `x⋅Si(x)+cos(x)+x⋅π/2`   | 3       |
+| `∫Ci`            | `x⋅Ci(x)-sin(x)`        | 3       |
+| `∫Cin`           | `x⋅γ+x⋅ln(x)+x-x⋅Ci(x)+sin(x)`| 3       |
+| `∫Shi`           | `x⋅Shi(x)-cosh(x)`      | 3       |
+| `∫Chi`           | `x⋅Chi(x)-sinh(x)`      | 3       |
+| `exp`            | [Natural exponential function][71]| 2, 3    |
+| `Ei`             | [Exponential integral][72]| 3       |
+| `E₁`             | [Complex exponential integral[72]| 3       |
+| `erf`            | [Error function][73]    | 3       |
+| `erfc`           | [Complementary error function][73]| 3       |
+| `erfi`           | [Imaginary error function][73]| 3       |
+| `erfcx`          | [Complex error function][73]| 3       |
+| `D₊`             | [Dawson function][74]   | 3       |
+| `D₋`             | [Dawson function][74]   | 3       |
+| `log`            | [Common logarithm][75]  | 3       |
+| `lg`             | [Binary logarithm][76]  | 3       |
+| `ln`             | [Natural logarithm][77] | 2, 3    |
+| `li`             | [Logarithmic integral][78]| 3       |
+| `Li`             | [Offset logarithmic integral][78]| 3       |
+| `Li₂`            | [Dilogarithm][79]       | 3       |
+| `log*`           | [Common iterated logarithm][80]| 3       |
+| `lg*`            | [Binary iterated logarithm][80]| 3       |
+| `ln*`            | [Natural iterated logarithm][80]| 3       |
+| `Lc`             | [][81]
+| `Ai`             | [Airy function][82]     | 3       |
+| `Bi`             | [Airy function][82]     | 3       |
+| `arg`            | [Complex argument][83]  | 2, 3    |
+| `sgn`            | [Signum][84]            | 2, 3    |
+| `HCN`            | [Highly composite numbers][85]| 3       |
+| `LCN`            | [Largely composite numbers][85]| 3       |
+| `agm`            | [Arithmetic-geometric mean][86]| 3       |
+| `mat`            | [Identity matrix][87]   | 3       |
+| `adj`            | [Adjugate matrix][88]   | 3       |
+| `inv`            | [Inverse matrix][89]    | 3       |
+| `∂erf`           | [`erf` derivative][90]  | 3       |
+| `∂erfc`          | [`erfc` derivative][90] | 3       |
+| `∂erfi`          | [`erfi` derivative][90] | 3       |
+| `∂erfcx`         | [`erfcx` derivative][90]| 3       |
+| `∂D₊`            | `1-2x⋅D₊(x)`            | 3       |
+| `∂D₋`            | `1+2x⋅D₋(x)`            | 3       |
+| `∂log`           | `1÷(x⋅ln(10))`          | 3       |
+| `∂lg`            | `1÷(x⋅ln(2))`           | 3       |
+| `∂ln`            | `1÷x`                   | 3       |
+| `∂li`            | `1÷ln(x)`               | 3       |
 | `∂Li₂`           | 
 | `∂Lc`            | 
 | `∂Ai`            | 
 | `∂Bi`            | 
-| `∫erf`           | 
-| `∫erfc`          | 
-| `∫erfi`          | 
+| `∫erf`           | [`erf` integral][90]  |
+| `∫erfc`          | [`erfc` integral][90] |
+| `∫erfi`          | [`erfi` integral][90] |
 | `∫log`           | 
 | `∫lg`            | 
 | `∫ln`            | 
@@ -474,25 +475,25 @@ Functions aren't available in version 1
 | `∂G`             | 
 | `∂K`             | 
 | `∂w`             | 
-| `Γ`              | 
+| `Γ`              | | 2, 3    |
 | `Λ`              | 
 | `Ξ`              | 
 | `Π`              | 
-| `Φ`              | 
+| `Φ`              | | 2, 3    |
 | `Ω`              | 
 | `β`              | 
 | `δ`              | 
 | `ζ`              | 
 | `η`              | 
-| `λ`              | 
-| `μ`              | 
+| `λ`              | | 2, 3    |
+| `μ`              | | 2, 3    |
 | `ξ`              | 
-| `π`              | 
+| `π`              | | 2, 3    |
 | `σ`              | 
 | `ς`              | 
-| `φ`              | 
+| `φ`              | | 2, 3    |
 | `ψ`              | 
-| `ω`              | 
+| `ω`              | | 2, 3    |
 | `∂Γ`             | 
 | `∂Ξ`             | 
 | `∂Π`             | 
@@ -652,3 +653,31 @@ Functions aren't available in version 1
   [61]: https://en.wikipedia.org/wiki/Inverse_hyperbolic_functions#Derivatives
   [62]: https://en.wikipedia.org/wiki/Inverse_trigonometric_functions#Indefinite_integrals_of_inverse_trigonometric_functions
   [63]: https://en.wikipedia.org/wiki/List_of_integrals_of_inverse_hyperbolic_functions
+  [64]: https://en.wikipedia.org/wiki/Exsecant
+  [65]: https://en.wikipedia.org/wiki/Versine
+  [66]: https://en.wikipedia.org/wiki/Cis_(mathematics)
+  [67]: https://en.wikipedia.org/wiki/Sinc_function
+  [68]: https://en.wikipedia.org/wiki/Exsecant#Inverse_functions
+  [69]: https://en.wikipedia.org/wiki/Versine#Inverse_functions
+  [70]: https://en.wikipedia.org/wiki/Trigonometric_integral
+  [71]: https://en.wikipedia.org/wiki/Exponential_function
+  [72]: https://en.wikipedia.org/wiki/Exponential_integral
+  [73]: https://en.wikipedia.org/wiki/Error_function
+  [74]: https://en.wikipedia.org/wiki/Dawson_function
+  [75]: https://en.wikipedia.org/wiki/Common_logarithm
+  [76]: https://en.wikipedia.org/wiki/Binary_logarithm
+  [77]: https://en.wikipedia.org/wiki/Natural_logarithm
+  [78]: https://en.wikipedia.org/wiki/Logarithmic_integral_function
+  [79]: https://en.wikipedia.org/wiki/Spence%27s_function
+  [80]: https://en.wikipedia.org/wiki/Iterated_logarithm
+  [81]:
+  [82]: https://en.wikipedia.org/wiki/Airy_function
+  [83]: https://en.wikipedia.org/wiki/Argument_(complex_analysis)
+  [84]: https://en.wikipedia.org/wiki/Sign_function
+  [85]: https://en.wikipedia.org/wiki/Highly_composite_number
+  [86]: https://en.wikipedia.org/wiki/Arithmetic%E2%80%93geometric_mean
+  [87]: https://en.wikipedia.org/wiki/Identity_matrix
+  [88]: https://en.wikipedia.org/wiki/Adjugate_matrix
+  [89]: https://en.wikipedia.org/wiki/Invertible_matrix
+  [90]: https://en.wikipedia.org/wiki/Error_function#Derivative_and_integral
+  [91]
