@@ -449,9 +449,9 @@ Functions aren't available in version 1
 | `∂Lc`            | 
 | `∂Ai`            | 
 | `∂Bi`            | 
-| `∫erf`           | [`erf` integral][90]  |
-| `∫erfc`          | [`erfc` integral][90] |
-| `∫erfi`          | [`erfi` integral][90] |
+| `∫erf`           | [`erf` integral][90]  | 3       |
+| `∫erfc`          | [`erfc` integral][90] | 3       |
+| `∫erfi`          | [`erfi` integral][90] | 3       |
 | `∫log`           | 
 | `∫lg`            | 
 | `∫ln`            | 
